@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <modelName>w_me_nvstick</modelName>
+      <txdName>w_me_nvstick</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="50" />
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

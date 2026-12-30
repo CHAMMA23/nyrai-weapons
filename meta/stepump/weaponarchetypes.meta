@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <modelName>2step_ump_supp_02</modelName>
+      <txdName>2step_ump_supp_02</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="500" />
+    </Item>
+    <Item>
+      <modelName>2step_ump_mag1</modelName>
+      <txdName>2step_ump_mag1</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="300" />
+    </Item>
+    <Item>
+      <modelName>2step_ump</modelName>
+      <txdName>2step_ump</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="500" />
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

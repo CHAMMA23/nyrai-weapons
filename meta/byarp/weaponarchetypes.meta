@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>byarp</modelName>
+      <txdName>byarp</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>byarp_skin_01</modelName>
+			<txdName>byarp_skin_01</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>w_ar_bundlear</modelName>
+      <txdName>w_ar_bundlear</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>w_ar_bundlear_skin</modelName>
+			<txdName>w_ar_bundlear_skin</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponInfoBlob>
+  <SlotNavigateOrder>
+    <Item>
+      <WeaponSlots>
+        <Item>
+          <OrderNumber value="551" />
+          <Entry>SLOT_WEAPON_LIGHT</Entry>
+        </Item>
+      </WeaponSlots>
+    </Item>
+  </SlotNavigateOrder>
+  <Infos>
+    <Item>
+      <Infos>
+        <Item OverrideForces="" type="CWeaponInfo">
+          <Name>WEAPON_LIGHT</Name>
+          <Model>w_me_sabe</Model>
+          <Audio>AUDIO_ITEM_FIREWORK</Audio>
+          <Slot>SLOT_WEAPON_LIGHT</Slot>
+          <DamageType>MELEE</DamageType>
+          <Explosion>
+            <Default>DONTCARE</Default>
+            <HitCar>DONTCARE</HitCar>
+            <HitTruck>DONTCARE</HitTruck>
+            <HitBike>DONTCARE</HitBike>
+            <HitBoat>DONTCARE</HitBoat>
+            <HitPlane>DONTCARE</HitPlane>
+          </Explosion>
+          <FireType>MELEE</FireType>
+          <WheelSlot>WHEEL_UNARMED_MELEE</WheelSlot>
+          <Group>GROUP_MELEE</Group>
+          <AmmoInfo ref="NULL" />
+          <AimingInfo ref="UNARMED_TARGETING_RESTRAINTS" />
+          <ClipSize value="0" />
+          <AccuracySpread value="0" />
+          <AccurateModeAccuracyModifier value="0.5" />
+          <RunAndGunAccuracyModifier value="2" />
+          <RunAndGunAccuracyMaxModifier value="1" />
+          <RecoilAccuracyMax value="0.000000" />
+          <RecoilErrorTime value="0.000000" />
+          <RecoilRecoveryRate value="0.000000" />
+          <RecoilAccuracyToAllowHeadShotAI value="1000" />
+          <MinHeadShotDistanceAI value="1000" />
+          <MaxHeadShotDistanceAI value="1000" />
+          <HeadShotDamageModifierAI value="1000" />
+          <RecoilAccuracyToAllowHeadShotPlayer value="0.175" />
+          <MinHeadShotDistancePlayer value="5" />
+          <MaxHeadShotDistancePlayer value="40" />
+          <HeadShotDamageModifierPlayer value="18" />
+          <Damage value="0" />
+          <DamageTime value="0" />
+          <DamageTimeInVehicle value="0" />
+          <DamageTimeInVehicleHeadShot value="0" />
+          <HitLimbsDamageModifier value="0.5" />
+          <NetworkHitLimbsDamageModifier value="0.8" />
+          <LightlyArmouredDamageModifier value="0.75" />
+          <Force value="0" />
+          <ForceHitPed value="100" />
+          <ForceHitVehicle value="0" />
+          <ForceHitFlyingHeli value="0" />
+          <ForceMaxStrengthMult value="1.2" />
+          <ForceFalloffRangeStart value="0" />
+          <ForceFalloffRangeEnd value="50" />
+          <ForceFalloffMin value="1" />
+          <ProjectileForce value="0" />
+          <FragImpulse value="2250" />
+          <Penetration value="0" />
+          <VerticalLaunchAdjustment value="0" />
+          <DropForwardVelocity value="0" />
+          <Speed value="2000" />
+          <BulletsInBatch value="1" />
+          <BatchSpread value="0" />
+          <ReloadTimeMP value="-1" />
+          <ReloadTimeSP value="-1" />
+          <VehicleReloadTime value="-1" />
+          <AnimReloadRate value="1" />
+          <BulletsPerAnimLoop value="1" />
+          <TimeBetweenShots value="0" />
+          <TimeLeftBetweenShotsWhereShouldFireIsCached value="-1" />
+          <SpinUpTime value="0" />
+          <SpinTime value="0" />
+          <SpinDownTime value="0" />
+          <AlternateWaitTime value="-1" />
+          <BulletBendingNearRadius value="0" />
+          <BulletBendingFarRadius value="0" />
+          <BulletBendingZoomedRadius value="0" />
+          <Fx>
+            <EffectGroup>WEAPON_EFFECT_GROUP_MELEE_SHARP</EffectGroup>
+            <FlashFx />
+            <FlashFxAlt />
+            <MuzzleSmokeFx />
+            <MuzzleSmokeFxMinLevel value="0" />
+            <MuzzleSmokeFxIncPerShot value="0" />
+            <MuzzleSmokeFxDecPerSec value="0" />
+            <ShellFx />
+            <TracerFx />
+            <PedDamageHash />
+            <TracerFxChanceSP value="0" />
+            <TracerFxChanceMP value="0" />
+            <FlashFxChanceSP value="0" />
+            <FlashFxChanceMP value="0" />
+            <FlashFxAltChance value="0" />
+            <FlashFxScale value="1" />
+            <FlashFxLightEnabled value="false" />
+            <FlashFxLightCastsShadows value="false" />
+            <FlashFxLightOffsetDist value="0" />
+            <FlashFxLightRGBAMin x="0" y="0" z="0" />
+            <FlashFxLightRGBAMax x="0" y="0" z="0" />
+            <FlashFxLightIntensityMinMax x="0" y="0" />
+            <FlashFxLightRangeMinMax x="0" y="0" />
+            <FlashFxLightFalloffMinMax x="0" y="0" />
+            <GroundDisturbFxEnabled value="false" />
+            <GroundDisturbFxDist value="5" />
+            <GroundDisturbFxNameDefault />
+            <GroundDisturbFxNameSand />
+            <GroundDisturbFxNameDirt />
+            <GroundDisturbFxNameWater />
+            <GroundDisturbFxNameFoliage />
+          </Fx>
+          <InitialRumbleDuration value="0" />
+          <InitialRumbleIntensity value="0" />
+          <InitialRumbleIntensityTrigger value="0" />
+          <RumbleDuration value="0" />
+          <RumbleIntensity value="0" />
+          <RumbleIntensityTrigger value="0" />
+          <RumbleDamageIntensity value="1" />
+          <NetworkPlayerDamageModifier value="1" />
+          <NetworkPedDamageModifier value="1" />
+          <NetworkHeadShotPlayerDamageModifier value="1" />
+          <LockOnRange value="10" />
+          <WeaponRange value="1.6" />
+          <BulletDirectionOffsetInDegrees value="0" />
+          <AiSoundRange value="-1" />
+          <AiPotentialBlastEventRange value="-1" />
+          <DamageFallOffRangeMin value="1.6" />
+          <DamageFallOffRangeMax value="1.6" />
+          <DamageFallOffModifier value="0.3" />
+          <VehicleWeaponHash />
+          <DefaultCameraHash>MELEE_AIM_CAMERA</DefaultCameraHash>
+          <CoverCameraHash>MELEE_AIM_IN_COVER_CAMERA</CoverCameraHash>
+          <CoverReadyToFireCameraHash />
+          <RunAndGunCameraHash />
+          <CinematicShootingCameraHash />
+          <AlternativeOrScopedCameraHash />
+          <RunAndGunAlternativeOrScopedCameraHash />
+          <CinematicShootingAlternativeOrScopedCameraHash />
+          <CameraFov value="50" />
+          <ZoomFactorForAccurateMode value="1" />
+          <RecoilShakeHash />
+          <RecoilShakeHashFirstPerson />
+          <AccuracyOffsetShakeHash />
+          <MinTimeBetweenRecoilShakes value="150" />
+          <RecoilShakeAmplitude value="0.000000" />
+          <ExplosionShakeAmplitude value="-1" />
+          <ReticuleHudPosition x="0" y="0" />
+          <AimOffsetMin x="0" y="0" z="0" />
+          <AimProbeLengthMin value="0" />
+          <AimOffsetMax x="0" y="0" z="0" />
+          <AimProbeLengthMax value="0" />
+          <AimOffsetMinFPSIdle x="0.178" y="0.392" z="0.135" />
+          <AimOffsetMedFPSIdle x="0.169" y="0.312" z="0.42" />
+          <AimOffsetMaxFPSIdle x="0.187" y="0.064" z="0.649" />
+          <AimOffsetMinFPSLT x="0.009" y="0.334" z="0.555" />
+          <AimOffsetMaxFPSLT x="0.062" y="-0.164" z="0.588" />
+          <AimOffsetMinFPSRNG x="0.114" y="0.39" z="0.485" />
+          <AimOffsetMaxFPSRNG x="0.113" y="-0.263" z="0.586" />
+          <AimOffsetMinFPSScope x="0.009" y="0.421" z="0.462" />
+          <AimOffsetMaxFPSScope x="0.037" y="-0.224" z="0.639" />
+          <AimOffsetEndPosMinFPSIdle x="0.208" y="0.7" z="0.003" />
+          <AimOffsetEndPosMedFPSIdle x="0.203" y="0.604" z="0.553" />
+          <AimOffsetEndPosMaxFPSIdle x="0.207" y="-0.04" z="0.942" />
+          <TorsoAimOffset x="0" y="0" />
+          <TorsoCrouchedAimOffset x="0" y="0" />
+          <LeftHandIkOffset x="0" y="0" z="0" />
+          <ReticuleMinSizeStanding value="1" />
+          <ReticuleMinSizeCrouched value="1" />
+          <ReticuleScale value="1" />
+          <ReticuleStyleHash />
+          <FirstPersonReticuleStyleHash />
+          <PickupHash>PICKUP_WEAPON_KNIFE</PickupHash>
+          <MPPickupHash />
+          <HumanNameHash>WEAPON_LIGHT</HumanNameHash>
+          <MovementModeConditionalIdle />
+          <StatName>KNIFE</StatName>
+          <KnockdownCount value="-1" />
+          <KillshotImpulseScale value="1" />
+          <NmShotTuningSet>Normal</NmShotTuningSet>
+          <AttachPoints>
+            <Item>
+              <AttachBone>gun_root</AttachBone>
+              <Components>
+                <Item>
+                  <Name>COMPONENT_HATCHET_SABE_SKIN_1</Name>
+                  <Default value="true" />
+                </Item>
+              </Components>
+            </Item>
+          </AttachPoints>
+          <GunFeedBone />
+          <TargetSequenceGroup />
+          <WeaponFlags>AllowMeleeBlock CarriedInHand ArmourPenetrating CanLockonOnFoot CanLockonInVehicle MeleeBlade UsableOnFoot UsableUnderwater UsableClimbing UsableInCover DoesRevivableDamage AllowCloseQuarterKills HasLowCoverSwaps NoWheelStats DangerousLookingMeleeWeapon QuitTransitionToIdleIntroOnWeaponChange DisableLeftHandIkWhenOnFoot UseFPSAimIK UseFPSSecondaryMotion UseFPSSecondaryMotion</WeaponFlags>
+          <TintSpecValues ref="TINT_DEFAULT" />
+          <FiringPatternAliases ref="NULL" />
+          <ReloadUpperBodyFixupExpressionData ref="default" />
+          <AmmoDiminishingRate value="0" />
+          <AimingBreathingAdditiveWeight value="1" />
+          <FiringBreathingAdditiveWeight value="1" />
+          <StealthAimingBreathingAdditiveWeight value="0" />
+          <StealthFiringBreathingAdditiveWeight value="0" />
+          <AimingLeanAdditiveWeight value="1" />
+          <FiringLeanAdditiveWeight value="1" />
+          <StealthAimingLeanAdditiveWeight value="0" />
+          <StealthFiringLeanAdditiveWeight value="0" />
+          <ExpandPedCapsuleRadius value="0" />
+          <AudioCollisionHash />
+          <HudDamage value="15" />
+          <HudSpeed value="20" />
+          <HudCapacity value="0" />
+          <HudAccuracy value="0" />
+          <HudRange value="0" />
+          <CamoDiffuseTexIdxs>
+            <Item key="w_me_knife_01">
+              <Item key="0" value="1" />
+              <Item key="1" value="2" />
+            </Item>
+          </CamoDiffuseTexIdxs>
+        </Item>
+      </Infos>
+    </Item>
+  </Infos>
+  <Name>Melee</Name>
+</CWeaponInfoBlob>

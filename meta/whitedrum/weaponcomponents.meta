@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponComponentInfoBlob>
+  <Infos>
+    <Item type="CWeaponComponentClipInfo">
+      <Name>COMPONENT_WHITEDRUM_CLIP_01</Name>
+      <Model></Model>
+      <LocName>WCT_CLIP1</LocName>
+      <LocDesc>WCD_AP_CLIP1</LocDesc>
+      <AttachBone>AAPClip</AttachBone>
+      <WeaponAttachBone>WAPClip</WeaponAttachBone>
+      <AccuracyModifier type="NULL"></AccuracyModifier>
+      <DamageModifier type="NULL"></DamageModifier>
+      <bShownOnWheel value="false"></bShownOnWheel>
+      <CreateObject value="true"></CreateObject>
+      <HudDamage value="0"></HudDamage>
+      <HudSpeed value="0"></HudSpeed>
+      <HudCapacity value="0"></HudCapacity>
+      <HudAccuracy value="0"></HudAccuracy>
+      <HudRange value="0"></HudRange>
+      <AmmoInfo></AmmoInfo>
+      <ClipSize value="18"></ClipSize>
+      <ReloadData ref="RELOAD_DEFAULT_WITH_EMPTIES"></ReloadData>
+    </Item>
+		<Item type="CWeaponComponentInfo">
+			<Name>COMPONENT_AP_WHITEDRUM_SKIN_1</Name>
+			<Model>w_pi_whitedrum_skin</Model>
+			<LocName>WCT_GRIP</LocName>
+			<LocDesc>WCD_GRIP</LocDesc>
+			<AttachBone>AAPGrip</AttachBone>
+			<WeaponAttachBone>gun_root</WeaponAttachBone>
+			<AccuracyModifier type="CWeaponAccuracyModifier"/>
+			<DamageModifier type="NULL"/>
+			<bShownOnWheel value="true"/>
+			<CreateObject value="true"/>
+			<HudDamage value="0"/>
+			<HudSpeed value="0"/>
+			<HudCapacity value="0"/>
+			<HudAccuracy value="-1"/>
+			<HudRange value="0"/>
+		</Item>
+
+
+  </Infos>
+  <InfoBlobName></InfoBlobName>
+</CWeaponComponentInfoBlob>

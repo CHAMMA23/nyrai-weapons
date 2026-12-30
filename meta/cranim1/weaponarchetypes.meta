@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>cr_skin5</modelName>
+      <txdName>cr_skin5</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+    <Item>
+      <modelName>cr_skin5_mag</modelName>
+      <txdName>cr_skin5_mag</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="100.0"></lodDist>
+    </Item>
+	
+		<Item>
+			<modelName>cr_skin5_anim</modelName>
+			<txdName>cr_skin5_anim</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

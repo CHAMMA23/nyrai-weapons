@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>animated_matrixcarbine</modelName>
+      <txdName>animated_matrixcarbine</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>animated_matrixcarbine_skin_01</modelName>
+			<txdName>animated_matrixcarbine_skin_01</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

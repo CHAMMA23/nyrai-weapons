@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>animated_matrixpistol</modelName>
+      <txdName>animated_matrixpistol</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>animated_matrixpistol_skin_01</modelName>
+      <txdName>animated_matrixpistol_skin_01</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

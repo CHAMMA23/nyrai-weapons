@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <modelName>crsig_supp</modelName>
+      <txdName>crsig_supp</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="300" />
+    </Item>
+    <Item>
+      <modelName>crsig_mag1</modelName>
+      <txdName>crsig_mag1</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="300" />
+    </Item>
+    <Item>
+      <modelName>crsig</modelName>
+      <txdName>crsig</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="500" />
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

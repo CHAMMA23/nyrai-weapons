@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>redbanshee</modelName>
+      <txdName>redbanshee</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>redbanshee_skin_01</modelName>
+			<txdName>redbanshee_skin_01</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

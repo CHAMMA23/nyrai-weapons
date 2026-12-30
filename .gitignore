@@ -1,0 +1,8 @@
+resource.rpf
+resource.sfl
+*.rpf.db
+*.sfl.db
+1104_backup.mp4
+node_modules/
+.DS_Store
+Thumbs.db

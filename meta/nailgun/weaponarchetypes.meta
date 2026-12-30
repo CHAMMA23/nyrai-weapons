@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>w_cm_nail</modelName>
+      <txdName>w_cm_nail</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>w_cm_nail_skin</modelName>
+      <txdName>w_cm_nail_skin</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

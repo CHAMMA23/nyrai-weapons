@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <modelName>ag_halloween_scarred</modelName>
+      <txdName>ag_halloween_scarred</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="500" />
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+    <InitDatas>
+        <Item>
+            <modelName>w_me_bladee</modelName>
+            <txdName>w_me_bladee</txdName>
+            <ptfxAssetName>NULL</ptfxAssetName>
+            <lodDist value="500.0"/>
+        </Item>
+        <Item>
+            <modelName>w_me_bladee_skin</modelName>
+            <txdName>w_me_bladee_skin</txdName>
+            <ptfxAssetName>NULL</ptfxAssetName>
+            <lodDist value="500.0"/>
+        </Item>
+    </InitDatas>
+</CWeaponModelInfo__InitDataList>

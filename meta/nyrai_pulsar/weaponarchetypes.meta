@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <modelName>ag_nyrai_pulsar</modelName>
+      <txdName>ag_nyrai_pulsar</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="100" />
+    </Item>
+    <Item>
+      <modelName>ag_nyrai_pulsar_skin_01</modelName>
+      <txdName>ag_nyrai_pulsar_skin_01</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+      <lodDist value="300" />
+    </Item>
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

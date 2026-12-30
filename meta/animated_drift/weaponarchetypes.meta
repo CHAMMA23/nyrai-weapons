@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+    <InitDatas>
+        <Item>
+            <modelName>animated_drift</modelName>
+            <txdName>animated_drift</txdName>
+            <ptfxAssetName>NULL</ptfxAssetName>
+            <lodDist value="500.0"/>
+        </Item>
+        <Item>
+            <modelName>animated_drift_skin_01</modelName>
+            <txdName>animated_drift_skin_01</txdName>
+            <ptfxAssetName>NULL</ptfxAssetName>
+            <lodDist value="500.0"/>
+        </Item>
+    </InitDatas>
+</CWeaponModelInfo__InitDataList>

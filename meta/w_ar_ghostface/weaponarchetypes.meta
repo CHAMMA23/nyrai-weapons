@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>w_ar_GHOSTFACE</modelName>
+      <txdName>w_ar_GHOSTFACE</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>w_ar_GHOSTFACE_skin</modelName>
+			<txdName>w_ar_GHOSTFACE_skin</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+
+		<Item>
+			<modelName>w_ar_GHOSTFACE_mag1</modelName>
+			<txdName>w_ar_GHOSTFACE_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

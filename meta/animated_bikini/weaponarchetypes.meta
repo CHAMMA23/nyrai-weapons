@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>animated_bikini</modelName>
+      <txdName>animated_bikini</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>animated_bikini_mag1</modelName>
+      <txdName>animated_bikini_mag1</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>animated_bikini_skin_01</modelName>
+			<txdName>animated_bikini_skin_01</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>

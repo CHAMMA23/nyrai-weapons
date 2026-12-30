@@ -1,0 +1,303 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CWeaponInfoBlob>
+  <SlotNavigateOrder>
+    <Item>
+      <WeaponSlots>
+        <Item>
+          <OrderNumber value="407" />
+          <Entry>SLOT_WEAPON_PCAMODRACO</Entry>
+        </Item>
+      </WeaponSlots>
+    </Item>
+  </SlotNavigateOrder>
+  <Infos>
+    <Item>
+      <Infos>
+        <Item type="CWeaponInfo">
+          <Name>WEAPON_PCAMODRACO</Name>
+          <Model>pcamodraco</Model>
+          <Audio>AUDIO_ITEM_CARBINERIFLE</Audio>
+          <Slot>SLOT_WEAPON_PCAMODRACO</Slot>
+          <Explosion>
+            <Default>DONTCARE</Default>
+            <HitCar>DONTCARE</HitCar>
+            <HitTruck>DONTCARE</HitTruck>
+            <HitBike>DONTCARE</HitBike>
+            <HitBoat>DONTCARE</HitBoat>
+            <HitPlane>DONTCARE</HitPlane>
+          </Explosion>
+          <WheelSlot>WHEEL_RIFLE</WheelSlot>
+          <Group>GROUP_RIFLE</Group>
+          <AmmoInfo ref="AMMO_RIFLE" />
+          <Fx>
+            <EffectGroup>WEAPON_EFFECT_GROUP_RIFLE_ASSAULT</EffectGroup>
+            <FlashFx>muz_assault_rifle</FlashFx>
+            <FlashFxAlt>muz_alternate_star</FlashFxAlt>
+            <FlashFxFP>muz_assault_rifle_fp</FlashFxFP>
+            <FlashFxAltFP />
+            <MuzzleSmokeFx>muz_smoking_barrel</MuzzleSmokeFx>
+            <MuzzleSmokeFxFP>muz_smoking_barrel_fp</MuzzleSmokeFxFP>
+            <MuzzleSmokeFxMinLevel value="0.3" />
+            <MuzzleSmokeFxIncPerShot value="0.1" />
+            <MuzzleSmokeFxDecPerSec value="0.25" />
+            <ShellFx>eject_auto</ShellFx>
+            <ShellFxFP>eject_auto_fp</ShellFxFP>
+            <TracerFx>bullet_tracer</TracerFx>
+            <PedDamageHash>BulletLarge</PedDamageHash>
+            <TracerFxChanceSP value="0.15" />
+            <TracerFxChanceMP value="0.75" />
+            <FlashFxChanceSP value="1" />
+            <FlashFxChanceMP value="1" />
+            <FlashFxAltChance value="0.2" />
+            <FlashFxScale value="1" />
+            <FlashFxLightEnabled value="true" />
+            <FlashFxLightCastsShadows value="false" />
+            <FlashFxLightOffsetDist value="0" />
+            <FlashFxLightRGBAMin x="255" y="93" z="25" />
+            <FlashFxLightRGBAMax x="255" y="100" z="50" />
+            <FlashFxLightIntensityMinMax x="1" y="2" />
+            <FlashFxLightRangeMinMax x="2.5" y="3.5" />
+            <FlashFxLightFalloffMinMax x="1024" y="1536" />
+            <GroundDisturbFxEnabled value="false" />
+            <GroundDisturbFxDist value="5" />
+            <GroundDisturbFxNameDefault />
+            <GroundDisturbFxNameSand />
+            <GroundDisturbFxNameDirt />
+            <GroundDisturbFxNameWater />
+            <GroundDisturbFxNameFoliage />
+          </Fx>
+          <InitialRumbleDuration value="90" />
+          <InitialRumbleIntensity value="0.7" />
+          <InitialRumbleIntensityTrigger value="0.95" />
+          <RumbleDuration value="90" />
+          <RumbleIntensity value="0.1" />
+          <RumbleIntensityTrigger value="0.8" />
+          <RumbleDamageIntensity value="1" />
+          <InitialRumbleDurationFps value="150" />
+          <InitialRumbleIntensityFps value="1" />
+          <RumbleDurationFps value="95" />
+          <RumbleIntensityFps value="1" />
+          <AiSoundRange value="-1" />
+          <AiPotentialBlastEventRange value="-1" />
+          <VehicleWeaponHash />
+          <DefaultCameraHash>DEFAULT_THIRD_PERSON_PED_AIM_CAMERA</DefaultCameraHash>
+          <CoverCameraHash>DEFAULT_THIRD_PERSON_PED_AIM_IN_COVER_CAMERA</CoverCameraHash>
+          <CoverReadyToFireCameraHash />
+          <RunAndGunCameraHash>DEFAULT_THIRD_PERSON_PED_RUN_AND_GUN_CAMERA</RunAndGunCameraHash>
+          <CinematicShootingCameraHash>DEFAULT_THIRD_PERSON_PED_CINEMATIC_SHOOTING_CAMERA</CinematicShootingCameraHash>
+          <AlternativeOrScopedCameraHash />
+          <RunAndGunAlternativeOrScopedCameraHash />
+          <CinematicShootingAlternativeOrScopedCameraHash />
+          <CameraFov value="35" />
+          <FirstPersonScopeFov value="20" />
+          <FirstPersonScopeAttachmentFov value="20" />
+          <FirstPersonRNGOffset x="0" y="0" z="0" />
+          <FirstPersonRNGRotationOffset x="0" y="0" z="0" />
+          <FirstPersonLTOffset x="0" y="0" z="0" />
+          <FirstPersonLTRotationOffset x="0" y="0" z="0" />
+          <FirstPersonScopeOffset x="0" y="-0.02" z="-0.023" />
+          <FirstPersonScopeAttachmentOffset x="0" y="0" z="-0.028" />
+          <FirstPersonScopeRotationOffset x="-0.7" y="0" z="0" />
+          <FirstPersonScopeAttachmentRotationOffset x="0" y="0" z="0" />
+          <FirstPersonAsThirdPersonIdleOffset x="-0.075" y="0" z="-0.05" />
+          <FirstPersonAsThirdPersonRNGOffset x="-0.025" y="0" z="-0.075" />
+          <FirstPersonAsThirdPersonLTOffset x="0.025" y="0" z="-0.075" />
+          <FirstPersonAsThirdPersonScopeOffset x="0.075" y="-0.05" z="-0.06" />
+          <FirstPersonAsThirdPersonWeaponBlockedOffset x="-0.1" y="0" z="-0.1" />
+          <FirstPersonDofSubjectMagnificationPowerFactorNear value="1.025" />
+          <FirstPersonDofMaxNearInFocusDistance value="0" />
+          <FirstPersonDofMaxNearInFocusDistanceBlendLevel value="0.3" />
+          <ZoomFactorForAccurateMode value="1.3" />
+          <ExplosionShakeAmplitude value="-1" />
+          <ReticuleHudPosition x="0" y="0" />
+          <AimOffsetMin x="0.25" y="0.2" z="0.6" />
+          <AimProbeLengthMin value="0.43" />
+          <AimOffsetMax x="0.165" y="-0.18" z="0.47" />
+          <AimProbeLengthMax value="0.34" />
+          <AimOffsetMinFPSIdle x="0.162" y="0.225" z="0.052" />
+          <AimOffsetMedFPSIdle x="0.187" y="0.197" z="0.321" />
+          <AimOffsetMaxFPSIdle x="0.155" y="0.038" z="0.364" />
+          <AimOffsetEndPosMinFPSIdle x="-0.284" y="0.612" z="-0.205" />
+          <AimOffsetEndPosMedFPSIdle x="-0.178" y="0.639" z="0.616" />
+          <AimOffsetEndPosMaxFPSIdle x="-0.217" y="-0.096" z="0.887" />
+          <AimOffsetMinFPSLT x="0.18" y="0.231" z="0.669" />
+          <AimOffsetMaxFPSLT x="0.048" y="-0.225" z="0.409" />
+          <AimOffsetMinFPSRNG x="0.12" y="0.275" z="0.509" />
+          <AimOffsetMaxFPSRNG x="0.138" y="-0.212" z="0.518" />
+          <AimOffsetMinFPSScope x="0.09" y="0.078" z="0.531" />
+          <AimOffsetMaxFPSScope x="0.006" y="-0.059" z="0.694" />
+          <TorsoAimOffset x="-1" y="0.55" />
+          <TorsoCrouchedAimOffset x="0.1" y="0.12" />
+          <LeftHandIkOffset x="0.015" y="0.095" z="-0.008" />
+          <ReticuleMinSizeStanding value="0.6" />
+          <ReticuleMinSizeCrouched value="0.5" />
+          <ReticuleScale value="0.3" />
+          <ReticuleStyleHash>WEAPONTYPE_RIFLE</ReticuleStyleHash>
+          <FirstPersonReticuleStyleHash />
+          <PickupHash>PICKUP_WEAPON_PCAMODRACO</PickupHash>
+          <MPPickupHash>PICKUP_AMMO_BULLET_MP</MPPickupHash>
+          <HumanNameHash>WEAPON_PCAMODRACO</HumanNameHash>
+          <MovementModeConditionalIdle>MMI_2Handed</MovementModeConditionalIdle>
+          <StatName>CRBNRIFLE</StatName>
+          <AttachPoints>
+            <Item>
+              <AttachBone>WAPClip</AttachBone>
+              <Components>
+                <Item>
+                  <Name>COMPONENT_PCAMODRACO_CLIP_01</Name>
+                  <Default value="true" />
+                </Item>
+              </Components>
+            </Item>
+            <Item>
+              <AttachBone>gun_root</AttachBone>
+              <Components>
+                <Item>
+                  <Name>COMPONENT_PCAMODRACO_SKIN_01</Name>
+                  <Default value="true" />
+                </Item>
+              </Components>
+            </Item>
+          </AttachPoints>
+          <GunFeedBone />
+          <TargetSequenceGroup />
+          <TintSpecValues ref="TINT_DEFAULT" />
+          <FiringPatternAliases ref="FIRING_PATTERN_RIFLE" />
+          <ReloadUpperBodyFixupExpressionData ref="default" />
+          <AmmoDiminishingRate value="3" />
+          <AimingBreathingAdditiveWeight value="1" />
+          <FiringBreathingAdditiveWeight value="1" />
+          <StealthAimingBreathingAdditiveWeight value="1" />
+          <StealthFiringBreathingAdditiveWeight value="1" />
+          <AimingLeanAdditiveWeight value="1" />
+          <FiringLeanAdditiveWeight value="1" />
+          <StealthAimingLeanAdditiveWeight value="1" />
+          <StealthFiringLeanAdditiveWeight value="1" />
+          <ExpandPedCapsuleRadius value="0" />
+          <AudioCollisionHash />
+          <CamoDiffuseTexIdxs>
+            <Item key="pcamodraco">
+              <Item value="1" key="0" />
+              <Item value="2" key="1" />
+            </Item>
+          </CamoDiffuseTexIdxs>
+          <DamageType>BULLET</DamageType>
+          <FireType>INSTANT_HIT</FireType>
+          <AimingInfo ref="RIFLE_LO_BASE_STRAFE" />
+          <ClipSize value="30" />
+          <AccuracySpread value="0.0" />
+          <AccurateModeAccuracyModifier value="0.5" />
+          <RunAndGunAccuracyModifier value="2.0" />
+          <RunAndGunAccuracyMaxModifier value="1.0" />
+          <RecoilAccuracyMax value="0.000000" />
+          <RecoilErrorTime value="0.000000" />
+          <RecoilRecoveryRate value="0.000000" />
+          <RecoilAccuracyToAllowHeadShotAI value="1.0" />
+          <MinHeadShotDistanceAI value="1.0" />
+          <MaxHeadShotDistanceAI value="50.0" />
+          <HeadShotDamageModifierAI value="1.0" />
+          <RecoilAccuracyToAllowHeadShotPlayer value="0.699999988079071" />
+          <MinHeadShotDistancePlayer value="1.0" />
+          <MaxHeadShotDistancePlayer value="50.0" />
+          <HeadShotDamageModifierPlayer value="1.0" />
+          <Damage value="27.5" />
+          <DamageTime value="0.0" />
+          <DamageTimeInVehicle value="0.0" />
+          <DamageTimeInVehicleHeadShot value="0.0" />
+          <HitLimbsDamageModifier value="0.8999999761581421" />
+          <NetworkHitLimbsDamageModifier value="1.0" />
+          <LightlyArmouredDamageModifier value="1.0" />
+          <Force value="75.0" />
+          <ForceHitPed value="140.0" />
+          <ForceHitVehicle value="1200.0" />
+          <ForceHitFlyingHeli value="1250.0" />
+          <OverrideForces>
+            <Item>
+              <BoneTag>BONETAG_HEAD</BoneTag>
+              <ForceFront value="80.0" />
+              <ForceBack value="50.0" />
+            </Item>
+            <Item>
+              <BoneTag>BONETAG_NECK</BoneTag>
+              <ForceFront value="60.0" />
+              <ForceBack value="90.0" />
+            </Item>
+            <Item>
+              <BoneTag>BONETAG_L_THIGH</BoneTag>
+              <ForceFront value="40.0" />
+              <ForceBack value="1.0" />
+            </Item>
+            <Item>
+              <BoneTag>BONETAG_R_THIGH</BoneTag>
+              <ForceFront value="40.0" />
+              <ForceBack value="1.0" />
+            </Item>
+            <Item>
+              <BoneTag>BONETAG_L_CALF</BoneTag>
+              <ForceFront value="70.0" />
+              <ForceBack value="80.0" />
+            </Item>
+            <Item>
+              <BoneTag>BONETAG_R_CALF</BoneTag>
+              <ForceFront value="60.0" />
+              <ForceBack value="100.0" />
+            </Item>
+          </OverrideForces>
+          <ForceMaxStrengthMult value="1.0" />
+          <ForceFalloffRangeStart value="0.0" />
+          <ForceFalloffRangeEnd value="50.0" />
+          <ForceFalloffMin value="1.0" />
+          <ProjectileForce value="0.0" />
+          <FragImpulse value="600.0" />
+          <Penetration value="0.10000000149011612" />
+          <VerticalLaunchAdjustment value="0.0" />
+          <DropForwardVelocity value="0.0" />
+          <Speed value="1000.0" />
+          <BulletsInBatch value="1.0" />
+          <BatchSpread value="0.0" />
+          <ReloadTimeMP value="-1.0" />
+          <ReloadTimeSP value="-1.0" />
+          <VehicleReloadTime value="1.0" />
+          <AnimReloadRate value="0.8999999761581421" />
+          <BulletsPerAnimLoop value="1" />
+          <TimeBetweenShots value="0.13500000536441803" />
+          <TimeLeftBetweenShotsWhereShouldFireIsCached value="-1.0" />
+          <SpinUpTime value="0.0" />
+          <SpinTime value="0.0" />
+          <SpinDownTime value="0.0" />
+          <AlternateWaitTime value="-1.0" />
+          <BulletBendingNearRadius value="0.0" />
+          <BulletBendingFarRadius value="0.75" />
+          <BulletBendingZoomedRadius value="0.375" />
+          <FirstPersonBulletBendingNearRadius value="0.0" />
+          <FirstPersonBulletBendingFarRadius value="0.75" />
+          <FirstPersonBulletBendingZoomedRadius value="0.375" />
+          <NetworkPlayerDamageModifier value="1.0" />
+          <NetworkPedDamageModifier value="1.0" />
+          <NetworkHeadShotPlayerDamageModifier value="1.25" />
+          <LockOnRange value="65.0" />
+          <WeaponRange value="200.0" />
+          <BulletDirectionOffsetInDegrees value="0.0" />
+          <DamageFallOffRangeMin value="100.0" />
+          <DamageFallOffRangeMax value="225.0" />
+          <DamageFallOffModifier value="0.30000001192092896" />
+          <RecoilShakeHash>ASSAULT_RIFLE_RECOIL_SHAKE</RecoilShakeHash>
+          <RecoilShakeHashFirstPerson>FPS_ASSAULT_RIFLE_RECOIL_SHAKE</RecoilShakeHashFirstPerson>
+          <AccuracyOffsetShakeHash>DEFAULT_THIRD_PERSON_ACCURACY_OFFSET_SHAKE</AccuracyOffsetShakeHash>
+          <MinTimeBetweenRecoilShakes value="100" />
+          <RecoilShakeAmplitude value="0.000000" />
+          <KnockdownCount value="-1" />
+          <KillshotImpulseScale value="1.0" />
+          <NmShotTuningSet>Automatic</NmShotTuningSet>
+          <WeaponFlags>CarriedInHand Automatic Gun CanLockonOnFoot CanLockonInVehicle CanFreeAim TwoHanded AnimReload AnimCrouchFire UsableOnFoot UsableInCover AllowEarlyExitFromFireAnimAfterBulletFired NoLeftHandIKWhenBlocked HasLowCoverReloads HasLowCoverSwaps LongWeapon UseFPSAimIK UseFPSSecondaryMotion</WeaponFlags>
+          <HudDamage value="32" />
+          <HudSpeed value="65" />
+          <HudCapacity value="40" />
+          <HudAccuracy value="55" />
+          <HudRange value="45" />
+        </Item>
+      </Infos>
+    </Item>
+  </Infos>
+  <Name>AR</Name>
+</CWeaponInfoBlob>

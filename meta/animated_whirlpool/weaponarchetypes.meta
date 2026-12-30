@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <lodDist value="500"></lodDist>
+      <modelName>animated_whirlpool</modelName>
+      <txdName>animated_whirlpool</txdName>
+      <ptfxAssetName>NULL</ptfxAssetName>
+    </Item>
+	
+	
+		<Item>
+			<modelName>animated_whirlpool_skin_01</modelName>
+			<txdName>animated_whirlpool_skin_01</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+
+		
+		
+  </InitDatas>
+</CWeaponModelInfo__InitDataList>
